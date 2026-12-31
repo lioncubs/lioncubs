@@ -18,37 +18,37 @@ Feel free to explore my repositories and don't hesitate to reach out!
 This list is automatically updated daily with my most starred repositories!
 
 <!-- STARS-LIST:START -->
-- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 345,587 - An agentic skills framework & software development methodology that works. `Shell`
-- [anthropics/skills](https://github.com/anthropics/skills) ⭐ 213,513 - Public repository for Agent Skills `Python`
-- [microsoft/vscode](https://github.com/microsoft/vscode) ⭐ 194,860 - Visual Studio Code `TypeScript`
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 166,496 - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. `Python`
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ⭐ 129,447 - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. `Go`
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) ⭐ 91,707 - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies `Rust`
-- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,759 - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. `Python`
-- [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 82,468 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows `Python`
-- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ⭐ 82,332 - 🎥      Make videos programmatically with React `TypeScript`
-- [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) ⭐ 49,340 - GitNexus: The Zero-Server Code Intelligence Engine  `TypeScript`
-- [github/awesome-copilot](https://github.com/github/awesome-copilot) ⭐ 42,555 - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot. `JavaScript`
-- [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) ⭐ 31,371 - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. `TypeScript`
-- [pypa/pipenv](https://github.com/pypa/pipenv) ⭐ 25,016 -  Python Development Workflow for Humans. `Python`
-- [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) ⭐ 18,594 - A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management. `Python`
-- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,497 - OpenWiki is a CLI that writes and maintains agent documentation for your codebase. `TypeScript`
-- [camel-ai/camel](https://github.com/camel-ai/camel) ⭐ 18,176 - 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org `Python`
+- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 346,116 - An agentic skills framework & software development methodology that works. `Shell`
+- [anthropics/skills](https://github.com/anthropics/skills) ⭐ 213,778 - Public repository for Agent Skills `Python`
+- [microsoft/vscode](https://github.com/microsoft/vscode) ⭐ 194,882 - Visual Studio Code `TypeScript`
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 167,176 - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. `Python`
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ⭐ 129,613 - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. `Go`
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) ⭐ 91,892 - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies `Rust`
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,825 - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. `Python`
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ⭐ 82,571 - 🎥      Make videos programmatically with React `TypeScript`
+- [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 82,532 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows `Python`
+- [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) ⭐ 49,353 - GitNexus: The Zero-Server Code Intelligence Engine  `TypeScript`
+- [github/awesome-copilot](https://github.com/github/awesome-copilot) ⭐ 42,569 - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot. `JavaScript`
+- [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) ⭐ 31,375 - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. `TypeScript`
+- [pypa/pipenv](https://github.com/pypa/pipenv) ⭐ 25,014 -  Python Development Workflow for Humans. `Python`
+- [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) ⭐ 18,596 - A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management. `Python`
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,509 - OpenWiki is a CLI that writes and maintains agent documentation for your codebase. `TypeScript`
+- [camel-ai/camel](https://github.com/camel-ai/camel) ⭐ 18,174 - 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org `Python`
 - [helm/charts](https://github.com/helm/charts) ⭐ 15,379 - ⚠️(OBSOLETE) Curated applications for Kubernetes `Go`
-- [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) ⭐ 10,811 - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services `Java`
-- [microsoft/vscode-copilot-chat](https://github.com/microsoft/vscode-copilot-chat) ⭐ 9,921 - Copilot Chat extension for VS Code `TypeScript`
-- [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) ⭐ 6,728 - Public documentation for Visual Studio Code `Markdown`
+- [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) ⭐ 10,810 - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services `Java`
+- [microsoft/vscode-copilot-chat](https://github.com/microsoft/vscode-copilot-chat) ⭐ 9,917 - Copilot Chat extension for VS Code `TypeScript`
+- [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) ⭐ 6,727 - Public documentation for Visual Studio Code `Markdown`
 - [devcontainers/spec](https://github.com/devcontainers/spec) ⭐ 5,890 - Development Containers: Use a container as a full-featured development environment.
-- [skyhook-io/radar](https://github.com/skyhook-io/radar) ⭐ 4,593 - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. `Go`
-- [onecli/onecli](https://github.com/onecli/onecli) ⭐ 3,754 - OneCLI is an open-source vault for the keys your AI agents use. `TypeScript`
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) ⭐ 4,601 - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. `Go`
+- [onecli/onecli](https://github.com/onecli/onecli) ⭐ 3,757 - OneCLI is an open-source vault for the keys your AI agents use. `TypeScript`
 - [devcontainers/cli](https://github.com/devcontainers/cli) ⭐ 3,081 - A reference implementation for the specification that can create and configure a dev container from a devcontainer.json. `TypeScript`
-- [devcontainers/images](https://github.com/devcontainers/images) ⭐ 2,161 - Repository for pre-built dev container images published under mcr.microsoft.com/devcontainers `Shell`
+- [devcontainers/images](https://github.com/devcontainers/images) ⭐ 2,160 - Repository for pre-built dev container images published under mcr.microsoft.com/devcontainers `Shell`
 - [devcontainers/features](https://github.com/devcontainers/features) ⭐ 1,567 - A collection of Dev Container Features managed by Dev Container spec maintainers. See https://github.com/devcontainers/feature-starter to publish your own `Shell`
-- [devcontainers/templates](https://github.com/devcontainers/templates) ⭐ 1,456 - Repository for Dev Container Templates that are managed by Dev Container spec maintainers. See https://github.com/devcontainers/template-starter to create your own! `Shell`
+- [devcontainers/templates](https://github.com/devcontainers/templates) ⭐ 1,455 - Repository for Dev Container Templates that are managed by Dev Container spec maintainers. See https://github.com/devcontainers/template-starter to create your own! `Shell`
 - [vscode-kubernetes-tools/vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) ⭐ 778 - Kubernetes extension for Visual Studio Code `TypeScript`
 - [tecladocode/python-refresher](https://github.com/tecladocode/python-refresher) ⭐ 669 - A Python refresher section for all our courses `Python`
 - [jfrog/boost](https://github.com/jfrog/boost) ⭐ 564 - Save tokens. Maximize context, Safely `Shell`
-- [bigguy345/Github-Copilot-Atlas](https://github.com/bigguy345/Github-Copilot-Atlas) ⭐ 454
+- [bigguy345/Github-Copilot-Atlas](https://github.com/bigguy345/Github-Copilot-Atlas) ⭐ 453
 - [burkeholland/anvil](https://github.com/burkeholland/anvil) ⭐ 154 - Evidence-first coding agent for GitHub Copilot CLI `HTML`
 - [mondaycom/agent-tool-protocol](https://github.com/mondaycom/agent-tool-protocol) ⭐ 102 - Agent Tool Protocol `TypeScript`
 - [bholmesdev/llm-knowledge-base-skills](https://github.com/bholmesdev/llm-knowledge-base-skills) ⭐ 48 - Agent skills that turn raw markdown notes into a self-updating LLM knowledge base `HTML`
